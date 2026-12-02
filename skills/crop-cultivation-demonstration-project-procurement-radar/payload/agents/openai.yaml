@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "农作物种植示范项目招投标商机雷达"
+display_name_en: "Crop Cultivation Demonstration Project Procurement Radar"
+short_description: "查询农作物种植、绿色高产及单产提升示范项目商机"
+description: "查询农作物种植示范项目招采线索，按作物、示范地块、种植实施和验收成果区分新品种、良种良法、绿色高产、单产提升、绿色防控及技术集成示范，并排除纯培训推广、科研试验、普通生产托管、农资孤立采购和设施工程；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $crop-cultivation-demonstration-project-procurement-radar 查询农作物种植示范项目商机，并保留作物品种、面积、技术路线、投入品、实施责任、成果和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天农作物种植示范项目，先看第1页。"
+  - "查河南小麦、玉米和大豆绿色高产及单产提升示范商机。"
+  - "分析近6个月种植示范项目中标线索，说明作物、面积、技术路线、投入品、成果和金额口径。"
+examples_en:
+  - "Find nationwide crop cultivation demonstration tenders from the past 30 days, starting with page one."
+  - "Find green high-yield and yield improvement demonstrations for wheat, corn and soybeans in Henan."
+  - "Analyze six months of demonstration awards by crop, area, technical route, inputs, deliverables and amount basis."
+interface:
+  display_name: "农作物种植示范项目招投标商机雷达"
+  short_description: "查询农作物种植、绿色高产及单产提升示范项目商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $crop-cultivation-demonstration-project-procurement-radar 查询农作物种植示范项目商机。"
